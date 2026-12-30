@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: nginx-deployment
+  name: seedly-deployment
   labels:
     app: frontend
 spec:
@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: bansalsaab/seedfrontend
+        image: bansalsaab/seedfrontend:latest 
         ports:
         - containerPort: 5173
