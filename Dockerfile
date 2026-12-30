@@ -2,10 +2,10 @@ FROM node:20-alpine
 
 WORKDIR /app
 
-RUN npm install
-
 COPY . .
+
+RUN npm install
 
 RUN npm run build
 
-CMD ["nginx","daemon off;"]
+CMD ["npm","start"]
